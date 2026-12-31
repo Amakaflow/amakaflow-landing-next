@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Footer() {
   return (
     <footer className="border-t border-white/5 py-12">
@@ -14,9 +16,16 @@ export default function Footer() {
           </div>
 
           {/* Links */}
-          <div className="flex items-center gap-6 text-sm text-[#F5F5F7]/40">
-            <a href="#" className="hover:text-[#F5F5F7]/70 transition-colors">Privacy</a>
-            <a href="#" className="hover:text-[#F5F5F7]/70 transition-colors">Terms</a>
+          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm text-[#F5F5F7]/40">
+            <Link href="/privacy" className="hover:text-[#F5F5F7]/70 transition-colors">Privacy Policy</Link>
+            <a
+              href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-[#F5F5F7]/70 transition-colors"
+            >
+              Terms of Use (EULA)
+            </a>
             <a href="#" className="hover:text-[#F5F5F7]/70 transition-colors">Contact</a>
             <a href="mailto:privacy@amakaflow.com?subject=Data+Deletion+Request" className="hover:text-[#A29BFE] transition-colors">Request data deletion</a>
           </div>
